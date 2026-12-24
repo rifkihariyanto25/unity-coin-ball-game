@@ -1,30 +1,30 @@
-# Game Bola Pengumpul Koin
+# Coin Collecting Ball Game
 
-Game 3D sederhana yang dibuat dengan Unity. Pemain menggerakkan bola untuk mengumpulkan koin sampai pesan kemenangan muncul.
+A simple 3D game made with Unity. The player moves a ball to collect coins until a winning message appears.
 
-## Fitur
+## Features
 
-- Pergerakan bola berbasis fisika Rigidbody
-- Kamera yang mengikuti pemain
-- Koin berputar dan skor yang bertambah saat koin diambil
-- Pesan kemenangan setelah 28 koin terkumpul
+- Ball movement based on Rigidbody physics
+- A camera that follows the player
+- Rotating coins and a score that increases when coins are collected
+- A winning message after 28 coins are collected
 
-## Teknologi
+## Tech Stack
 
 - Unity 5.6.7f1
 - C#
 
-## Struktur Proyek
+## Project Structure
 
-| Lokasi | Isi |
+| Path | Contents |
 |---|---|
-| `Assets/Script/PlayerController.cs` | Gerakan bola, skor, dan kondisi menang |
-| `Assets/Script/CameraController.cs` | Kamera pengikut |
-| `Assets/Script/Rotator.cs` | Rotasi koin |
+| `Assets/Script/PlayerController.cs` | Ball movement, score, and win condition |
+| `Assets/Script/CameraController.cs` | Follow camera |
+| `Assets/Script/Rotator.cs` | Coin rotation |
 
-## Cara Menjalankan
+## Getting Started
 
-1. Pasang Unity 5.6.7f1 atau versi yang kompatibel.
-2. Buka folder repositori ini sebagai proyek Unity.
-3. Buka scene `Assets/Scene/GamePTS.unity`, lalu tekan Play.
-4. Gerakkan bola dengan tombol panah atau WASD.
+1. Install Unity 5.6.7f1 or a compatible version.
+2. Open this repository folder as a Unity project.
+3. Open the scene `Assets/Scene/GamePTS.unity`, then press Play.
+4. Move the ball with the arrow keys or WASD.
